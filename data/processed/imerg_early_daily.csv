@@ -1,5 +1,4 @@
 time,var,district,value
-2026-11-18,rain_mm,Ampara,0.0
 2026-11-19,rain_mm,Ampara,0.5
 2026-11-20,rain_mm,Ampara,0.3
 2026-11-21,rain_mm,Ampara,0.6
@@ -10,7 +9,7 @@ time,var,district,value
 2026-11-26,rain_mm,Ampara,4.9
 2026-11-27,rain_mm,Ampara,4.6
 2026-11-28,rain_mm,Ampara,0.9
-2026-11-18,rain_mm,Anuradhapura,0.0
+2026-11-29,rain_mm,Ampara,0.0
 2026-11-19,rain_mm,Anuradhapura,0.0
 2026-11-20,rain_mm,Anuradhapura,0.0
 2026-11-21,rain_mm,Anuradhapura,1.5
@@ -21,7 +20,7 @@ time,var,district,value
 2026-11-26,rain_mm,Anuradhapura,1.7
 2026-11-27,rain_mm,Anuradhapura,0.9
 2026-11-28,rain_mm,Anuradhapura,1.3
-2026-11-18,rain_mm,Badulla,0.1
+2026-11-29,rain_mm,Anuradhapura,0.0
 2026-11-19,rain_mm,Badulla,0.4
 2026-11-20,rain_mm,Badulla,5.1
 2026-11-21,rain_mm,Badulla,3.4
@@ -32,7 +31,7 @@ time,var,district,value
 2026-11-26,rain_mm,Badulla,16.4
 2026-11-27,rain_mm,Badulla,6.0
 2026-11-28,rain_mm,Badulla,1.4
-2026-11-18,rain_mm,Batticaloa,0.0
+2026-11-29,rain_mm,Badulla,0.1
 2026-11-19,rain_mm,Batticaloa,0.0
 2026-11-20,rain_mm,Batticaloa,0.2
 2026-11-21,rain_mm,Batticaloa,0.8
@@ -43,7 +42,7 @@ time,var,district,value
 2026-11-26,rain_mm,Batticaloa,2.2
 2026-11-27,rain_mm,Batticaloa,1.2
 2026-11-28,rain_mm,Batticaloa,0.7
-2026-11-18,rain_mm,Colombo,0.0
+2026-11-29,rain_mm,Batticaloa,0.0
 2026-11-19,rain_mm,Colombo,0.0
 2026-11-20,rain_mm,Colombo,8.8
 2026-11-21,rain_mm,Colombo,0.1
@@ -54,7 +53,7 @@ time,var,district,value
 2026-11-26,rain_mm,Colombo,11.3
 2026-11-27,rain_mm,Colombo,9.2
 2026-11-28,rain_mm,Colombo,7.2
-2026-11-18,rain_mm,Galle,0.7
+2026-11-29,rain_mm,Colombo,0.1
 2026-11-19,rain_mm,Galle,0.0
 2026-11-20,rain_mm,Galle,4.6
 2026-11-21,rain_mm,Galle,1.4
@@ -65,7 +64,7 @@ time,var,district,value
 2026-11-26,rain_mm,Galle,6.7
 2026-11-27,rain_mm,Galle,6.4
 2026-11-28,rain_mm,Galle,14.8
-2026-11-18,rain_mm,Gampaha,0.0
+2026-11-29,rain_mm,Galle,0.9
 2026-11-19,rain_mm,Gampaha,0.0
 2026-11-20,rain_mm,Gampaha,6.2
 2026-11-21,rain_mm,Gampaha,0.7
@@ -76,7 +75,7 @@ time,var,district,value
 2026-11-26,rain_mm,Gampaha,9.4
 2026-11-27,rain_mm,Gampaha,9.7
 2026-11-28,rain_mm,Gampaha,4.0
-2026-11-18,rain_mm,Hambantota,4.1
+2026-11-29,rain_mm,Gampaha,0.0
 2026-11-19,rain_mm,Hambantota,0.0
 2026-11-20,rain_mm,Hambantota,0.2
 2026-11-21,rain_mm,Hambantota,0.1
@@ -87,7 +86,7 @@ time,var,district,value
 2026-11-26,rain_mm,Hambantota,4.1
 2026-11-27,rain_mm,Hambantota,2.8
 2026-11-28,rain_mm,Hambantota,0.6
-2026-11-18,rain_mm,Jaffna,0.0
+2026-11-29,rain_mm,Hambantota,0.3
 2026-11-19,rain_mm,Jaffna,0.0
 2026-11-20,rain_mm,Jaffna,0.0
 2026-11-21,rain_mm,Jaffna,0.0
@@ -98,7 +97,7 @@ time,var,district,value
 2026-11-26,rain_mm,Jaffna,1.7
 2026-11-27,rain_mm,Jaffna,0.1
 2026-11-28,rain_mm,Jaffna,0.4
-2026-11-18,rain_mm,Kalutara,0.2
+2026-11-29,rain_mm,Jaffna,0.0
 2026-11-19,rain_mm,Kalutara,0.0
 2026-11-20,rain_mm,Kalutara,9.7
 2026-11-21,rain_mm,Kalutara,0.2
@@ -109,7 +108,7 @@ time,var,district,value
 2026-11-26,rain_mm,Kalutara,11.9
 2026-11-27,rain_mm,Kalutara,10.0
 2026-11-28,rain_mm,Kalutara,7.6
-2026-11-18,rain_mm,Kandy,0.0
+2026-11-29,rain_mm,Kalutara,1.5
 2026-11-19,rain_mm,Kandy,0.0
 2026-11-20,rain_mm,Kandy,11.1
 2026-11-21,rain_mm,Kandy,4.5
@@ -120,7 +119,7 @@ time,var,district,value
 2026-11-26,rain_mm,Kandy,16.0
 2026-11-27,rain_mm,Kandy,7.1
 2026-11-28,rain_mm,Kandy,1.0
-2026-11-18,rain_mm,Kegalle,0.0
+2026-11-29,rain_mm,Kandy,0.0
 2026-11-19,rain_mm,Kegalle,0.0
 2026-11-20,rain_mm,Kegalle,18.1
 2026-11-21,rain_mm,Kegalle,1.3
@@ -131,7 +130,7 @@ time,var,district,value
 2026-11-26,rain_mm,Kegalle,17.6
 2026-11-27,rain_mm,Kegalle,12.3
 2026-11-28,rain_mm,Kegalle,2.7
-2026-11-18,rain_mm,Kilinochchi,0.0
+2026-11-29,rain_mm,Kegalle,0.0
 2026-11-19,rain_mm,Kilinochchi,0.0
 2026-11-20,rain_mm,Kilinochchi,0.0
 2026-11-21,rain_mm,Kilinochchi,0.0
@@ -142,7 +141,7 @@ time,var,district,value
 2026-11-26,rain_mm,Kilinochchi,1.0
 2026-11-27,rain_mm,Kilinochchi,0.0
 2026-11-28,rain_mm,Kilinochchi,0.1
-2026-11-18,rain_mm,Kurunegala,0.0
+2026-11-29,rain_mm,Kilinochchi,0.0
 2026-11-19,rain_mm,Kurunegala,0.0
 2026-11-20,rain_mm,Kurunegala,7.6
 2026-11-21,rain_mm,Kurunegala,2.8
@@ -153,7 +152,7 @@ time,var,district,value
 2026-11-26,rain_mm,Kurunegala,7.4
 2026-11-27,rain_mm,Kurunegala,4.8
 2026-11-28,rain_mm,Kurunegala,0.7
-2026-11-18,rain_mm,Mannar,0.0
+2026-11-29,rain_mm,Kurunegala,0.0
 2026-11-19,rain_mm,Mannar,0.0
 2026-11-20,rain_mm,Mannar,0.0
 2026-11-21,rain_mm,Mannar,0.2
@@ -164,7 +163,7 @@ time,var,district,value
 2026-11-26,rain_mm,Mannar,1.5
 2026-11-27,rain_mm,Mannar,1.4
 2026-11-28,rain_mm,Mannar,0.7
-2026-11-18,rain_mm,Matale,0.0
+2026-11-29,rain_mm,Mannar,0.0
 2026-11-19,rain_mm,Matale,0.0
 2026-11-20,rain_mm,Matale,2.7
 2026-11-21,rain_mm,Matale,6.9
@@ -175,7 +174,7 @@ time,var,district,value
 2026-11-26,rain_mm,Matale,10.8
 2026-11-27,rain_mm,Matale,5.1
 2026-11-28,rain_mm,Matale,2.7
-2026-11-18,rain_mm,Matara,1.1
+2026-11-29,rain_mm,Matale,0.0
 2026-11-19,rain_mm,Matara,0.0
 2026-11-20,rain_mm,Matara,3.8
 2026-11-21,rain_mm,Matara,2.4
@@ -186,7 +185,7 @@ time,var,district,value
 2026-11-26,rain_mm,Matara,3.8
 2026-11-27,rain_mm,Matara,8.5
 2026-11-28,rain_mm,Matara,6.0
-2026-11-18,rain_mm,Monaragala,0.8
+2026-11-29,rain_mm,Matara,4.2
 2026-11-19,rain_mm,Monaragala,0.0
 2026-11-20,rain_mm,Monaragala,1.1
 2026-11-21,rain_mm,Monaragala,1.0
@@ -197,7 +196,7 @@ time,var,district,value
 2026-11-26,rain_mm,Monaragala,12.6
 2026-11-27,rain_mm,Monaragala,5.0
 2026-11-28,rain_mm,Monaragala,0.6
-2026-11-18,rain_mm,Mullaitivu,0.0
+2026-11-29,rain_mm,Monaragala,0.0
 2026-11-19,rain_mm,Mullaitivu,0.0
 2026-11-20,rain_mm,Mullaitivu,0.0
 2026-11-21,rain_mm,Mullaitivu,0.5
@@ -208,7 +207,7 @@ time,var,district,value
 2026-11-26,rain_mm,Mullaitivu,0.9
 2026-11-27,rain_mm,Mullaitivu,0.4
 2026-11-28,rain_mm,Mullaitivu,0.3
-2026-11-18,rain_mm,Nuwara Eliya,0.1
+2026-11-29,rain_mm,Mullaitivu,0.0
 2026-11-19,rain_mm,Nuwara Eliya,0.3
 2026-11-20,rain_mm,Nuwara Eliya,14.6
 2026-11-21,rain_mm,Nuwara Eliya,3.1
@@ -219,7 +218,7 @@ time,var,district,value
 2026-11-26,rain_mm,Nuwara Eliya,21.1
 2026-11-27,rain_mm,Nuwara Eliya,10.3
 2026-11-28,rain_mm,Nuwara Eliya,1.3
-2026-11-18,rain_mm,Polonnaruwa,0.0
+2026-11-29,rain_mm,Nuwara Eliya,0.4
 2026-11-19,rain_mm,Polonnaruwa,0.0
 2026-11-20,rain_mm,Polonnaruwa,0.2
 2026-11-21,rain_mm,Polonnaruwa,2.9
@@ -230,7 +229,7 @@ time,var,district,value
 2026-11-26,rain_mm,Polonnaruwa,2.1
 2026-11-27,rain_mm,Polonnaruwa,2.8
 2026-11-28,rain_mm,Polonnaruwa,3.3
-2026-11-18,rain_mm,Puttalam,0.0
+2026-11-29,rain_mm,Polonnaruwa,0.0
 2026-11-19,rain_mm,Puttalam,0.0
 2026-11-20,rain_mm,Puttalam,0.4
 2026-11-21,rain_mm,Puttalam,1.4
@@ -241,7 +240,7 @@ time,var,district,value
 2026-11-26,rain_mm,Puttalam,8.3
 2026-11-27,rain_mm,Puttalam,5.6
 2026-11-28,rain_mm,Puttalam,1.7
-2026-11-18,rain_mm,Ratnapura,2.5
+2026-11-29,rain_mm,Puttalam,0.0
 2026-11-19,rain_mm,Ratnapura,0.3
 2026-11-20,rain_mm,Ratnapura,12.2
 2026-11-21,rain_mm,Ratnapura,3.6
@@ -252,7 +251,7 @@ time,var,district,value
 2026-11-26,rain_mm,Ratnapura,18.7
 2026-11-27,rain_mm,Ratnapura,12.7
 2026-11-28,rain_mm,Ratnapura,6.9
-2026-11-18,rain_mm,Trincomalee,0.0
+2026-11-29,rain_mm,Ratnapura,1.6
 2026-11-19,rain_mm,Trincomalee,0.0
 2026-11-20,rain_mm,Trincomalee,0.0
 2026-11-21,rain_mm,Trincomalee,1.6
@@ -263,7 +262,7 @@ time,var,district,value
 2026-11-26,rain_mm,Trincomalee,2.7
 2026-11-27,rain_mm,Trincomalee,0.7
 2026-11-28,rain_mm,Trincomalee,3.4
-2026-11-18,rain_mm,Vavuniya,0.0
+2026-11-29,rain_mm,Trincomalee,0.0
 2026-11-19,rain_mm,Vavuniya,0.0
 2026-11-20,rain_mm,Vavuniya,0.0
 2026-11-21,rain_mm,Vavuniya,0.4
@@ -274,3 +273,4 @@ time,var,district,value
 2026-11-26,rain_mm,Vavuniya,0.2
 2026-11-27,rain_mm,Vavuniya,0.4
 2026-11-28,rain_mm,Vavuniya,1.2
+2026-11-29,rain_mm,Vavuniya,0.0
