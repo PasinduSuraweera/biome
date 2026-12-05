@@ -704,7 +704,7 @@ time,var,district,value
 2026-12-03,rain_mm,Batticaloa|Koralai Pattu West,19.4
 2026-12-04,rain_mm,Batticaloa|Koralai Pattu West,11.5
 2026-11-24,rain_mm,Batticaloa|Manmunai North,18.9
-2026-11-25,rain_mm,Batticaloa|Manmunai North,11.7
+2026-11-25,rain_mm,Batticaloa|Manmunai North,11.5
 2026-11-26,rain_mm,Batticaloa|Manmunai North,3.7
 2026-11-27,rain_mm,Batticaloa|Manmunai North,1.0
 2026-11-28,rain_mm,Batticaloa|Manmunai North,0.2
@@ -2222,7 +2222,7 @@ time,var,district,value
 2026-12-03,rain_mm,Kurunegala|Kotawehera,10.5
 2026-12-04,rain_mm,Kurunegala|Kotawehera,5.7
 2026-11-24,rain_mm,Kurunegala|Kuliyapitiya East,16.4
-2026-11-25,rain_mm,Kurunegala|Kuliyapitiya East,34.7
+2026-11-25,rain_mm,Kurunegala|Kuliyapitiya East,34.8
 2026-11-26,rain_mm,Kurunegala|Kuliyapitiya East,12.8
 2026-11-27,rain_mm,Kurunegala|Kuliyapitiya East,4.6
 2026-11-28,rain_mm,Kurunegala|Kuliyapitiya East,0.0
