@@ -319,6 +319,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Ampara,0.0
 2026-07-01,Evap_tavg,Ampara,0.0
 2026-08-01,Evap_tavg,Ampara,0.0
+2026-09-01,Evap_tavg,Ampara,0.0
 2000-01-01,Evap_tavg,Anuradhapura,0.0
 2000-02-01,Evap_tavg,Anuradhapura,0.0
 2000-03-01,Evap_tavg,Anuradhapura,0.0
@@ -639,6 +640,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Anuradhapura,0.0
 2026-07-01,Evap_tavg,Anuradhapura,0.0
 2026-08-01,Evap_tavg,Anuradhapura,0.0
+2026-09-01,Evap_tavg,Anuradhapura,0.0
 2000-01-01,Evap_tavg,Badulla,0.0
 2000-02-01,Evap_tavg,Badulla,0.0
 2000-03-01,Evap_tavg,Badulla,0.0
@@ -959,6 +961,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Badulla,0.0
 2026-07-01,Evap_tavg,Badulla,0.0
 2026-08-01,Evap_tavg,Badulla,0.0
+2026-09-01,Evap_tavg,Badulla,0.0
 2000-01-01,Evap_tavg,Batticaloa,0.0
 2000-02-01,Evap_tavg,Batticaloa,0.0
 2000-03-01,Evap_tavg,Batticaloa,0.0
@@ -1279,6 +1282,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Batticaloa,0.0
 2026-07-01,Evap_tavg,Batticaloa,0.0
 2026-08-01,Evap_tavg,Batticaloa,0.0
+2026-09-01,Evap_tavg,Batticaloa,0.0
 2000-01-01,Evap_tavg,Colombo,0.0
 2000-02-01,Evap_tavg,Colombo,0.0
 2000-03-01,Evap_tavg,Colombo,0.0
@@ -1599,6 +1603,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Colombo,0.0
 2026-07-01,Evap_tavg,Colombo,0.0
 2026-08-01,Evap_tavg,Colombo,0.0
+2026-09-01,Evap_tavg,Colombo,0.0
 2000-01-01,Evap_tavg,Galle,0.0
 2000-02-01,Evap_tavg,Galle,0.0
 2000-03-01,Evap_tavg,Galle,0.0
@@ -1919,6 +1924,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Galle,0.0
 2026-07-01,Evap_tavg,Galle,0.0
 2026-08-01,Evap_tavg,Galle,0.0
+2026-09-01,Evap_tavg,Galle,0.0
 2000-01-01,Evap_tavg,Gampaha,0.0
 2000-02-01,Evap_tavg,Gampaha,0.0
 2000-03-01,Evap_tavg,Gampaha,0.0
@@ -2239,6 +2245,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Gampaha,0.0
 2026-07-01,Evap_tavg,Gampaha,0.0
 2026-08-01,Evap_tavg,Gampaha,0.0
+2026-09-01,Evap_tavg,Gampaha,0.0
 2000-01-01,Evap_tavg,Hambantota,0.0
 2000-02-01,Evap_tavg,Hambantota,0.0
 2000-03-01,Evap_tavg,Hambantota,0.0
@@ -2559,6 +2566,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Hambantota,0.0
 2026-07-01,Evap_tavg,Hambantota,0.0
 2026-08-01,Evap_tavg,Hambantota,0.0
+2026-09-01,Evap_tavg,Hambantota,0.0
 2000-01-01,Evap_tavg,Jaffna,
 2000-02-01,Evap_tavg,Jaffna,
 2000-03-01,Evap_tavg,Jaffna,
@@ -2879,6 +2887,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Jaffna,
 2026-07-01,Evap_tavg,Jaffna,
 2026-08-01,Evap_tavg,Jaffna,
+2026-09-01,Evap_tavg,Jaffna,
 2000-01-01,Evap_tavg,Kalutara,0.0
 2000-02-01,Evap_tavg,Kalutara,0.0
 2000-03-01,Evap_tavg,Kalutara,0.0
@@ -3199,6 +3208,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Kalutara,0.0
 2026-07-01,Evap_tavg,Kalutara,0.0
 2026-08-01,Evap_tavg,Kalutara,0.0
+2026-09-01,Evap_tavg,Kalutara,0.0
 2000-01-01,Evap_tavg,Kandy,0.0
 2000-02-01,Evap_tavg,Kandy,0.0
 2000-03-01,Evap_tavg,Kandy,0.0
@@ -3519,6 +3529,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Kandy,0.0
 2026-07-01,Evap_tavg,Kandy,0.0
 2026-08-01,Evap_tavg,Kandy,0.0
+2026-09-01,Evap_tavg,Kandy,0.0
 2000-01-01,Evap_tavg,Kegalle,0.0
 2000-02-01,Evap_tavg,Kegalle,0.0
 2000-03-01,Evap_tavg,Kegalle,0.0
@@ -3839,6 +3850,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Kegalle,0.0
 2026-07-01,Evap_tavg,Kegalle,0.0
 2026-08-01,Evap_tavg,Kegalle,0.0
+2026-09-01,Evap_tavg,Kegalle,0.0
 2000-01-01,Evap_tavg,Kilinochchi,0.0
 2000-02-01,Evap_tavg,Kilinochchi,0.0001
 2000-03-01,Evap_tavg,Kilinochchi,0.0
@@ -4159,6 +4171,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Kilinochchi,0.0
 2026-07-01,Evap_tavg,Kilinochchi,0.0
 2026-08-01,Evap_tavg,Kilinochchi,0.0
+2026-09-01,Evap_tavg,Kilinochchi,0.0
 2000-01-01,Evap_tavg,Kurunegala,0.0
 2000-02-01,Evap_tavg,Kurunegala,0.0
 2000-03-01,Evap_tavg,Kurunegala,0.0
@@ -4479,6 +4492,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Kurunegala,0.0
 2026-07-01,Evap_tavg,Kurunegala,0.0
 2026-08-01,Evap_tavg,Kurunegala,0.0
+2026-09-01,Evap_tavg,Kurunegala,0.0
 2000-01-01,Evap_tavg,Mannar,0.0
 2000-02-01,Evap_tavg,Mannar,0.0
 2000-03-01,Evap_tavg,Mannar,0.0
@@ -4799,6 +4813,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Mannar,0.0
 2026-07-01,Evap_tavg,Mannar,0.0
 2026-08-01,Evap_tavg,Mannar,0.0
+2026-09-01,Evap_tavg,Mannar,0.0
 2000-01-01,Evap_tavg,Matale,0.0
 2000-02-01,Evap_tavg,Matale,0.0
 2000-03-01,Evap_tavg,Matale,0.0
@@ -5119,6 +5134,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Matale,0.0001
 2026-07-01,Evap_tavg,Matale,0.0
 2026-08-01,Evap_tavg,Matale,0.0
+2026-09-01,Evap_tavg,Matale,0.0
 2000-01-01,Evap_tavg,Matara,0.0
 2000-02-01,Evap_tavg,Matara,0.0
 2000-03-01,Evap_tavg,Matara,0.0
@@ -5439,6 +5455,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Matara,0.0
 2026-07-01,Evap_tavg,Matara,0.0
 2026-08-01,Evap_tavg,Matara,0.0
+2026-09-01,Evap_tavg,Matara,0.0
 2000-01-01,Evap_tavg,Monaragala,0.0
 2000-02-01,Evap_tavg,Monaragala,0.0
 2000-03-01,Evap_tavg,Monaragala,0.0
@@ -5759,6 +5776,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Monaragala,0.0
 2026-07-01,Evap_tavg,Monaragala,0.0
 2026-08-01,Evap_tavg,Monaragala,0.0
+2026-09-01,Evap_tavg,Monaragala,0.0
 2000-01-01,Evap_tavg,Mullaitivu,0.0
 2000-02-01,Evap_tavg,Mullaitivu,0.0001
 2000-03-01,Evap_tavg,Mullaitivu,0.0
@@ -6079,6 +6097,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Mullaitivu,0.0
 2026-07-01,Evap_tavg,Mullaitivu,0.0
 2026-08-01,Evap_tavg,Mullaitivu,0.0
+2026-09-01,Evap_tavg,Mullaitivu,0.0
 2000-01-01,Evap_tavg,Nuwara Eliya,0.0
 2000-02-01,Evap_tavg,Nuwara Eliya,0.0
 2000-03-01,Evap_tavg,Nuwara Eliya,0.0
@@ -6399,6 +6418,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Nuwara Eliya,0.0
 2026-07-01,Evap_tavg,Nuwara Eliya,0.0
 2026-08-01,Evap_tavg,Nuwara Eliya,0.0
+2026-09-01,Evap_tavg,Nuwara Eliya,0.0
 2000-01-01,Evap_tavg,Polonnaruwa,0.0
 2000-02-01,Evap_tavg,Polonnaruwa,0.0
 2000-03-01,Evap_tavg,Polonnaruwa,0.0
@@ -6719,6 +6739,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Polonnaruwa,0.0
 2026-07-01,Evap_tavg,Polonnaruwa,0.0
 2026-08-01,Evap_tavg,Polonnaruwa,0.0
+2026-09-01,Evap_tavg,Polonnaruwa,0.0
 2000-01-01,Evap_tavg,Puttalam,0.0001
 2000-02-01,Evap_tavg,Puttalam,0.0
 2000-03-01,Evap_tavg,Puttalam,0.0
@@ -7039,6 +7060,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Puttalam,0.0
 2026-07-01,Evap_tavg,Puttalam,0.0
 2026-08-01,Evap_tavg,Puttalam,0.0
+2026-09-01,Evap_tavg,Puttalam,0.0
 2000-01-01,Evap_tavg,Ratnapura,0.0
 2000-02-01,Evap_tavg,Ratnapura,0.0
 2000-03-01,Evap_tavg,Ratnapura,0.0
@@ -7359,6 +7381,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Ratnapura,0.0
 2026-07-01,Evap_tavg,Ratnapura,0.0
 2026-08-01,Evap_tavg,Ratnapura,0.0
+2026-09-01,Evap_tavg,Ratnapura,0.0
 2000-01-01,Evap_tavg,Trincomalee,0.0
 2000-02-01,Evap_tavg,Trincomalee,0.0001
 2000-03-01,Evap_tavg,Trincomalee,0.0001
@@ -7679,6 +7702,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Trincomalee,0.0
 2026-07-01,Evap_tavg,Trincomalee,0.0
 2026-08-01,Evap_tavg,Trincomalee,0.0
+2026-09-01,Evap_tavg,Trincomalee,0.0
 2000-01-01,Evap_tavg,Vavuniya,0.0
 2000-02-01,Evap_tavg,Vavuniya,0.0001
 2000-03-01,Evap_tavg,Vavuniya,0.0
@@ -7999,6 +8023,7 @@ time,var,district,value
 2026-06-01,Evap_tavg,Vavuniya,0.0
 2026-07-01,Evap_tavg,Vavuniya,0.0
 2026-08-01,Evap_tavg,Vavuniya,0.0
+2026-09-01,Evap_tavg,Vavuniya,0.0
 2000-01-01,Rainf_f_tavg,Ampara,0.0001
 2000-02-01,Rainf_f_tavg,Ampara,0.0001
 2000-03-01,Rainf_f_tavg,Ampara,0.0
@@ -8319,6 +8344,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Ampara,0.0
 2026-07-01,Rainf_f_tavg,Ampara,0.0
 2026-08-01,Rainf_f_tavg,Ampara,0.0
+2026-09-01,Rainf_f_tavg,Ampara,0.0
 2000-01-01,Rainf_f_tavg,Anuradhapura,0.0
 2000-02-01,Rainf_f_tavg,Anuradhapura,0.0001
 2000-03-01,Rainf_f_tavg,Anuradhapura,0.0
@@ -8639,6 +8665,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Anuradhapura,0.0
 2026-07-01,Rainf_f_tavg,Anuradhapura,0.0
 2026-08-01,Rainf_f_tavg,Anuradhapura,0.0
+2026-09-01,Rainf_f_tavg,Anuradhapura,0.0
 2000-01-01,Rainf_f_tavg,Badulla,0.0001
 2000-02-01,Rainf_f_tavg,Badulla,0.0001
 2000-03-01,Rainf_f_tavg,Badulla,0.0
@@ -8959,6 +8986,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Badulla,0.0
 2026-07-01,Rainf_f_tavg,Badulla,0.0
 2026-08-01,Rainf_f_tavg,Badulla,0.0
+2026-09-01,Rainf_f_tavg,Badulla,0.0
 2000-01-01,Rainf_f_tavg,Batticaloa,0.0001
 2000-02-01,Rainf_f_tavg,Batticaloa,0.0001
 2000-03-01,Rainf_f_tavg,Batticaloa,0.0
@@ -9279,6 +9307,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Batticaloa,0.0
 2026-07-01,Rainf_f_tavg,Batticaloa,0.0
 2026-08-01,Rainf_f_tavg,Batticaloa,0.0
+2026-09-01,Rainf_f_tavg,Batticaloa,0.0
 2000-01-01,Rainf_f_tavg,Colombo,0.0001
 2000-02-01,Rainf_f_tavg,Colombo,0.0001
 2000-03-01,Rainf_f_tavg,Colombo,0.0001
@@ -9599,6 +9628,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Colombo,0.0001
 2026-07-01,Rainf_f_tavg,Colombo,0.0
 2026-08-01,Rainf_f_tavg,Colombo,0.0
+2026-09-01,Rainf_f_tavg,Colombo,0.0001
 2000-01-01,Rainf_f_tavg,Galle,0.0001
 2000-02-01,Rainf_f_tavg,Galle,0.0001
 2000-03-01,Rainf_f_tavg,Galle,0.0001
@@ -9919,6 +9949,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Galle,0.0
 2026-07-01,Rainf_f_tavg,Galle,0.0
 2026-08-01,Rainf_f_tavg,Galle,0.0
+2026-09-01,Rainf_f_tavg,Galle,0.0001
 2000-01-01,Rainf_f_tavg,Gampaha,0.0001
 2000-02-01,Rainf_f_tavg,Gampaha,0.0001
 2000-03-01,Rainf_f_tavg,Gampaha,0.0
@@ -10239,6 +10270,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Gampaha,0.0
 2026-07-01,Rainf_f_tavg,Gampaha,0.0
 2026-08-01,Rainf_f_tavg,Gampaha,0.0
+2026-09-01,Rainf_f_tavg,Gampaha,0.0001
 2000-01-01,Rainf_f_tavg,Hambantota,0.0001
 2000-02-01,Rainf_f_tavg,Hambantota,0.0001
 2000-03-01,Rainf_f_tavg,Hambantota,0.0001
@@ -10559,6 +10591,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Hambantota,0.0
 2026-07-01,Rainf_f_tavg,Hambantota,0.0
 2026-08-01,Rainf_f_tavg,Hambantota,0.0
+2026-09-01,Rainf_f_tavg,Hambantota,0.0001
 2000-01-01,Rainf_f_tavg,Jaffna,
 2000-02-01,Rainf_f_tavg,Jaffna,
 2000-03-01,Rainf_f_tavg,Jaffna,
@@ -10879,6 +10912,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Jaffna,
 2026-07-01,Rainf_f_tavg,Jaffna,
 2026-08-01,Rainf_f_tavg,Jaffna,
+2026-09-01,Rainf_f_tavg,Jaffna,
 2000-01-01,Rainf_f_tavg,Kalutara,0.0001
 2000-02-01,Rainf_f_tavg,Kalutara,0.0001
 2000-03-01,Rainf_f_tavg,Kalutara,0.0001
@@ -11199,6 +11233,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Kalutara,0.0
 2026-07-01,Rainf_f_tavg,Kalutara,0.0
 2026-08-01,Rainf_f_tavg,Kalutara,0.0
+2026-09-01,Rainf_f_tavg,Kalutara,0.0001
 2000-01-01,Rainf_f_tavg,Kandy,0.0001
 2000-02-01,Rainf_f_tavg,Kandy,0.0001
 2000-03-01,Rainf_f_tavg,Kandy,0.0
@@ -11519,6 +11554,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Kandy,0.0
 2026-07-01,Rainf_f_tavg,Kandy,0.0
 2026-08-01,Rainf_f_tavg,Kandy,0.0
+2026-09-01,Rainf_f_tavg,Kandy,0.0001
 2000-01-01,Rainf_f_tavg,Kegalle,0.0001
 2000-02-01,Rainf_f_tavg,Kegalle,0.0001
 2000-03-01,Rainf_f_tavg,Kegalle,0.0
@@ -11839,6 +11875,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Kegalle,0.0
 2026-07-01,Rainf_f_tavg,Kegalle,0.0
 2026-08-01,Rainf_f_tavg,Kegalle,0.0
+2026-09-01,Rainf_f_tavg,Kegalle,0.0001
 2000-01-01,Rainf_f_tavg,Kilinochchi,0.0
 2000-02-01,Rainf_f_tavg,Kilinochchi,0.0
 2000-03-01,Rainf_f_tavg,Kilinochchi,0.0
@@ -12159,6 +12196,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Kilinochchi,0.0
 2026-07-01,Rainf_f_tavg,Kilinochchi,0.0
 2026-08-01,Rainf_f_tavg,Kilinochchi,0.0
+2026-09-01,Rainf_f_tavg,Kilinochchi,0.0
 2000-01-01,Rainf_f_tavg,Kurunegala,0.0001
 2000-02-01,Rainf_f_tavg,Kurunegala,0.0001
 2000-03-01,Rainf_f_tavg,Kurunegala,0.0
@@ -12479,6 +12517,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Kurunegala,0.0
 2026-07-01,Rainf_f_tavg,Kurunegala,0.0
 2026-08-01,Rainf_f_tavg,Kurunegala,0.0
+2026-09-01,Rainf_f_tavg,Kurunegala,0.0001
 2000-01-01,Rainf_f_tavg,Mannar,0.0
 2000-02-01,Rainf_f_tavg,Mannar,0.0
 2000-03-01,Rainf_f_tavg,Mannar,0.0
@@ -12799,6 +12838,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Mannar,0.0
 2026-07-01,Rainf_f_tavg,Mannar,0.0
 2026-08-01,Rainf_f_tavg,Mannar,0.0
+2026-09-01,Rainf_f_tavg,Mannar,0.0
 2000-01-01,Rainf_f_tavg,Matale,0.0001
 2000-02-01,Rainf_f_tavg,Matale,0.0001
 2000-03-01,Rainf_f_tavg,Matale,0.0
@@ -13119,6 +13159,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Matale,0.0
 2026-07-01,Rainf_f_tavg,Matale,0.0
 2026-08-01,Rainf_f_tavg,Matale,0.0
+2026-09-01,Rainf_f_tavg,Matale,0.0001
 2000-01-01,Rainf_f_tavg,Matara,0.0001
 2000-02-01,Rainf_f_tavg,Matara,0.0001
 2000-03-01,Rainf_f_tavg,Matara,0.0001
@@ -13439,6 +13480,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Matara,0.0
 2026-07-01,Rainf_f_tavg,Matara,0.0
 2026-08-01,Rainf_f_tavg,Matara,0.0
+2026-09-01,Rainf_f_tavg,Matara,0.0001
 2000-01-01,Rainf_f_tavg,Monaragala,0.0001
 2000-02-01,Rainf_f_tavg,Monaragala,0.0001
 2000-03-01,Rainf_f_tavg,Monaragala,0.0
@@ -13759,6 +13801,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Monaragala,0.0
 2026-07-01,Rainf_f_tavg,Monaragala,0.0
 2026-08-01,Rainf_f_tavg,Monaragala,0.0
+2026-09-01,Rainf_f_tavg,Monaragala,0.0
 2000-01-01,Rainf_f_tavg,Mullaitivu,0.0
 2000-02-01,Rainf_f_tavg,Mullaitivu,0.0
 2000-03-01,Rainf_f_tavg,Mullaitivu,0.0
@@ -14079,6 +14122,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Mullaitivu,0.0
 2026-07-01,Rainf_f_tavg,Mullaitivu,0.0
 2026-08-01,Rainf_f_tavg,Mullaitivu,0.0
+2026-09-01,Rainf_f_tavg,Mullaitivu,0.0
 2000-01-01,Rainf_f_tavg,Nuwara Eliya,0.0001
 2000-02-01,Rainf_f_tavg,Nuwara Eliya,0.0001
 2000-03-01,Rainf_f_tavg,Nuwara Eliya,0.0
@@ -14399,6 +14443,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Nuwara Eliya,0.0
 2026-07-01,Rainf_f_tavg,Nuwara Eliya,0.0
 2026-08-01,Rainf_f_tavg,Nuwara Eliya,0.0
+2026-09-01,Rainf_f_tavg,Nuwara Eliya,0.0001
 2000-01-01,Rainf_f_tavg,Polonnaruwa,0.0001
 2000-02-01,Rainf_f_tavg,Polonnaruwa,0.0001
 2000-03-01,Rainf_f_tavg,Polonnaruwa,0.0
@@ -14719,6 +14764,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Polonnaruwa,0.0
 2026-07-01,Rainf_f_tavg,Polonnaruwa,0.0
 2026-08-01,Rainf_f_tavg,Polonnaruwa,0.0
+2026-09-01,Rainf_f_tavg,Polonnaruwa,0.0
 2000-01-01,Rainf_f_tavg,Puttalam,0.0001
 2000-02-01,Rainf_f_tavg,Puttalam,0.0001
 2000-03-01,Rainf_f_tavg,Puttalam,0.0
@@ -15039,6 +15085,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Puttalam,0.0
 2026-07-01,Rainf_f_tavg,Puttalam,0.0
 2026-08-01,Rainf_f_tavg,Puttalam,0.0
+2026-09-01,Rainf_f_tavg,Puttalam,0.0
 2000-01-01,Rainf_f_tavg,Ratnapura,0.0001
 2000-02-01,Rainf_f_tavg,Ratnapura,0.0001
 2000-03-01,Rainf_f_tavg,Ratnapura,0.0001
@@ -15359,6 +15406,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Ratnapura,0.0
 2026-07-01,Rainf_f_tavg,Ratnapura,0.0
 2026-08-01,Rainf_f_tavg,Ratnapura,0.0
+2026-09-01,Rainf_f_tavg,Ratnapura,0.0001
 2000-01-01,Rainf_f_tavg,Trincomalee,0.0001
 2000-02-01,Rainf_f_tavg,Trincomalee,0.0
 2000-03-01,Rainf_f_tavg,Trincomalee,0.0
@@ -15679,6 +15727,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Trincomalee,0.0
 2026-07-01,Rainf_f_tavg,Trincomalee,0.0
 2026-08-01,Rainf_f_tavg,Trincomalee,0.0
+2026-09-01,Rainf_f_tavg,Trincomalee,0.0
 2000-01-01,Rainf_f_tavg,Vavuniya,0.0
 2000-02-01,Rainf_f_tavg,Vavuniya,0.0
 2000-03-01,Rainf_f_tavg,Vavuniya,0.0
@@ -15999,6 +16048,7 @@ time,var,district,value
 2026-06-01,Rainf_f_tavg,Vavuniya,0.0
 2026-07-01,Rainf_f_tavg,Vavuniya,0.0
 2026-08-01,Rainf_f_tavg,Vavuniya,0.0
+2026-09-01,Rainf_f_tavg,Vavuniya,0.0
 2000-01-01,RootMoist_inst,Ampara,471.751
 2000-02-01,RootMoist_inst,Ampara,443.3904
 2000-03-01,RootMoist_inst,Ampara,417.6104
@@ -16319,6 +16369,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Ampara,296.4302
 2026-07-01,RootMoist_inst,Ampara,244.3808
 2026-08-01,RootMoist_inst,Ampara,238.8197
+2026-09-01,RootMoist_inst,Ampara,225.4917
 2000-01-01,RootMoist_inst,Anuradhapura,459.4208
 2000-02-01,RootMoist_inst,Anuradhapura,413.5491
 2000-03-01,RootMoist_inst,Anuradhapura,374.4253
@@ -16639,6 +16690,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Anuradhapura,299.1774
 2026-07-01,RootMoist_inst,Anuradhapura,253.2603
 2026-08-01,RootMoist_inst,Anuradhapura,243.0482
+2026-09-01,RootMoist_inst,Anuradhapura,231.4228
 2000-01-01,RootMoist_inst,Badulla,457.2718
 2000-02-01,RootMoist_inst,Badulla,432.2576
 2000-03-01,RootMoist_inst,Badulla,417.0401
@@ -16959,6 +17011,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Badulla,316.2924
 2026-07-01,RootMoist_inst,Badulla,266.897
 2026-08-01,RootMoist_inst,Badulla,258.0789
+2026-09-01,RootMoist_inst,Badulla,254.4083
 2000-01-01,RootMoist_inst,Batticaloa,368.5614
 2000-02-01,RootMoist_inst,Batticaloa,338.3288
 2000-03-01,RootMoist_inst,Batticaloa,303.7348
@@ -17279,6 +17332,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Batticaloa,218.7723
 2026-07-01,RootMoist_inst,Batticaloa,172.6071
 2026-08-01,RootMoist_inst,Batticaloa,168.3723
+2026-09-01,RootMoist_inst,Batticaloa,153.473
 2000-01-01,RootMoist_inst,Colombo,464.6698
 2000-02-01,RootMoist_inst,Colombo,439.0986
 2000-03-01,RootMoist_inst,Colombo,447.0513
@@ -17599,6 +17653,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Colombo,452.1619
 2026-07-01,RootMoist_inst,Colombo,424.0012
 2026-08-01,RootMoist_inst,Colombo,429.0887
+2026-09-01,RootMoist_inst,Colombo,441.8206
 2000-01-01,RootMoist_inst,Galle,510.6753
 2000-02-01,RootMoist_inst,Galle,484.4327
 2000-03-01,RootMoist_inst,Galle,484.5743
@@ -17919,6 +17974,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Galle,458.2037
 2026-07-01,RootMoist_inst,Galle,428.5823
 2026-08-01,RootMoist_inst,Galle,430.3717
+2026-09-01,RootMoist_inst,Galle,441.1975
 2000-01-01,RootMoist_inst,Gampaha,547.1831
 2000-02-01,RootMoist_inst,Gampaha,515.9745
 2000-03-01,RootMoist_inst,Gampaha,516.4335
@@ -18239,6 +18295,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Gampaha,508.5444
 2026-07-01,RootMoist_inst,Gampaha,487.7286
 2026-08-01,RootMoist_inst,Gampaha,488.5184
+2026-09-01,RootMoist_inst,Gampaha,493.5241
 2000-01-01,RootMoist_inst,Hambantota,411.2709
 2000-02-01,RootMoist_inst,Hambantota,384.8556
 2000-03-01,RootMoist_inst,Hambantota,377.5105
@@ -18559,6 +18616,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Hambantota,252.9618
 2026-07-01,RootMoist_inst,Hambantota,214.2661
 2026-08-01,RootMoist_inst,Hambantota,206.7059
+2026-09-01,RootMoist_inst,Hambantota,221.7441
 2000-01-01,RootMoist_inst,Jaffna,
 2000-02-01,RootMoist_inst,Jaffna,
 2000-03-01,RootMoist_inst,Jaffna,
@@ -18879,6 +18937,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Jaffna,
 2026-07-01,RootMoist_inst,Jaffna,
 2026-08-01,RootMoist_inst,Jaffna,
+2026-09-01,RootMoist_inst,Jaffna,
 2000-01-01,RootMoist_inst,Kalutara,517.8165
 2000-02-01,RootMoist_inst,Kalutara,492.0755
 2000-03-01,RootMoist_inst,Kalutara,497.8921
@@ -19199,6 +19258,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Kalutara,483.2962
 2026-07-01,RootMoist_inst,Kalutara,457.6558
 2026-08-01,RootMoist_inst,Kalutara,465.6738
+2026-09-01,RootMoist_inst,Kalutara,474.044
 2000-01-01,RootMoist_inst,Kandy,576.6232
 2000-02-01,RootMoist_inst,Kandy,544.3325
 2000-03-01,RootMoist_inst,Kandy,529.164
@@ -19519,6 +19579,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Kandy,496.8006
 2026-07-01,RootMoist_inst,Kandy,460.0352
 2026-08-01,RootMoist_inst,Kandy,451.2529
+2026-09-01,RootMoist_inst,Kandy,455.1917
 2000-01-01,RootMoist_inst,Kegalle,583.3249
 2000-02-01,RootMoist_inst,Kegalle,551.7844
 2000-03-01,RootMoist_inst,Kegalle,547.6744
@@ -19839,6 +19900,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Kegalle,540.9121
 2026-07-01,RootMoist_inst,Kegalle,517.7689
 2026-08-01,RootMoist_inst,Kegalle,527.856
+2026-09-01,RootMoist_inst,Kegalle,534.0625
 2000-01-01,RootMoist_inst,Kilinochchi,432.1616
 2000-02-01,RootMoist_inst,Kilinochchi,368.5326
 2000-03-01,RootMoist_inst,Kilinochchi,298.3814
@@ -20159,6 +20221,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Kilinochchi,261.3862
 2026-07-01,RootMoist_inst,Kilinochchi,230.0717
 2026-08-01,RootMoist_inst,Kilinochchi,217.7616
+2026-09-01,RootMoist_inst,Kilinochchi,207.9974
 2000-01-01,RootMoist_inst,Kurunegala,497.2595
 2000-02-01,RootMoist_inst,Kurunegala,459.6909
 2000-03-01,RootMoist_inst,Kurunegala,443.9512
@@ -20479,6 +20542,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Kurunegala,434.2961
 2026-07-01,RootMoist_inst,Kurunegala,401.9778
 2026-08-01,RootMoist_inst,Kurunegala,395.8658
+2026-09-01,RootMoist_inst,Kurunegala,401.5239
 2000-01-01,RootMoist_inst,Mannar,567.424
 2000-02-01,RootMoist_inst,Mannar,513.2575
 2000-03-01,RootMoist_inst,Mannar,460.3468
@@ -20799,6 +20863,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Mannar,397.7383
 2026-07-01,RootMoist_inst,Mannar,346.6155
 2026-08-01,RootMoist_inst,Mannar,326.7369
+2026-09-01,RootMoist_inst,Mannar,305.9214
 2000-01-01,RootMoist_inst,Matale,520.7581
 2000-02-01,RootMoist_inst,Matale,481.3124
 2000-03-01,RootMoist_inst,Matale,453.4938
@@ -21119,6 +21184,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Matale,426.7402
 2026-07-01,RootMoist_inst,Matale,379.3943
 2026-08-01,RootMoist_inst,Matale,362.05
+2026-09-01,RootMoist_inst,Matale,364.3672
 2000-01-01,RootMoist_inst,Matara,522.7097
 2000-02-01,RootMoist_inst,Matara,493.9345
 2000-03-01,RootMoist_inst,Matara,488.3505
@@ -21439,6 +21505,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Matara,440.6841
 2026-07-01,RootMoist_inst,Matara,403.52
 2026-08-01,RootMoist_inst,Matara,391.0204
+2026-09-01,RootMoist_inst,Matara,397.49
 2000-01-01,RootMoist_inst,Monaragala,466.0689
 2000-02-01,RootMoist_inst,Monaragala,437.7563
 2000-03-01,RootMoist_inst,Monaragala,422.2958
@@ -21759,6 +21826,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Monaragala,281.3307
 2026-07-01,RootMoist_inst,Monaragala,234.6554
 2026-08-01,RootMoist_inst,Monaragala,228.0509
+2026-09-01,RootMoist_inst,Monaragala,230.9883
 2000-01-01,RootMoist_inst,Mullaitivu,526.6297
 2000-02-01,RootMoist_inst,Mullaitivu,460.7121
 2000-03-01,RootMoist_inst,Mullaitivu,387.9878
@@ -22079,6 +22147,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Mullaitivu,316.5819
 2026-07-01,RootMoist_inst,Mullaitivu,278.339
 2026-08-01,RootMoist_inst,Mullaitivu,260.0284
+2026-09-01,RootMoist_inst,Mullaitivu,244.2808
 2000-01-01,RootMoist_inst,Nuwara Eliya,450.2188
 2000-02-01,RootMoist_inst,Nuwara Eliya,427.3943
 2000-03-01,RootMoist_inst,Nuwara Eliya,420.7401
@@ -22399,6 +22468,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Nuwara Eliya,385.1937
 2026-07-01,RootMoist_inst,Nuwara Eliya,354.8316
 2026-08-01,RootMoist_inst,Nuwara Eliya,356.0739
+2026-09-01,RootMoist_inst,Nuwara Eliya,363.3036
 2000-01-01,RootMoist_inst,Polonnaruwa,462.4411
 2000-02-01,RootMoist_inst,Polonnaruwa,423.7716
 2000-03-01,RootMoist_inst,Polonnaruwa,385.5545
@@ -22719,6 +22789,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Polonnaruwa,305.0894
 2026-07-01,RootMoist_inst,Polonnaruwa,254.4268
 2026-08-01,RootMoist_inst,Polonnaruwa,240.0027
+2026-09-01,RootMoist_inst,Polonnaruwa,226.9653
 2000-01-01,RootMoist_inst,Puttalam,433.0296
 2000-02-01,RootMoist_inst,Puttalam,394.9318
 2000-03-01,RootMoist_inst,Puttalam,377.6736
@@ -23039,6 +23110,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Puttalam,335.4378
 2026-07-01,RootMoist_inst,Puttalam,306.5883
 2026-08-01,RootMoist_inst,Puttalam,297.2338
+2026-09-01,RootMoist_inst,Puttalam,299.6074
 2000-01-01,RootMoist_inst,Ratnapura,476.367
 2000-02-01,RootMoist_inst,Ratnapura,452.9438
 2000-03-01,RootMoist_inst,Ratnapura,453.3288
@@ -23359,6 +23431,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Ratnapura,409.4103
 2026-07-01,RootMoist_inst,Ratnapura,373.7241
 2026-08-01,RootMoist_inst,Ratnapura,370.7801
+2026-09-01,RootMoist_inst,Ratnapura,378.088
 2000-01-01,RootMoist_inst,Trincomalee,548.6972
 2000-02-01,RootMoist_inst,Trincomalee,496.6127
 2000-03-01,RootMoist_inst,Trincomalee,438.9974
@@ -23679,6 +23752,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Trincomalee,344.6228
 2026-07-01,RootMoist_inst,Trincomalee,298.3318
 2026-08-01,RootMoist_inst,Trincomalee,280.1181
+2026-09-01,RootMoist_inst,Trincomalee,259.1947
 2000-01-01,RootMoist_inst,Vavuniya,549.4931
 2000-02-01,RootMoist_inst,Vavuniya,491.8038
 2000-03-01,RootMoist_inst,Vavuniya,433.088
@@ -23999,6 +24073,7 @@ time,var,district,value
 2026-06-01,RootMoist_inst,Vavuniya,360.9576
 2026-07-01,RootMoist_inst,Vavuniya,313.0764
 2026-08-01,RootMoist_inst,Vavuniya,296.3491
+2026-09-01,RootMoist_inst,Vavuniya,276.0614
 2000-01-01,SoilMoi0_10cm_inst,Ampara,32.4477
 2000-02-01,SoilMoi0_10cm_inst,Ampara,31.0354
 2000-03-01,SoilMoi0_10cm_inst,Ampara,29.3497
@@ -24319,6 +24394,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Ampara,21.335
 2026-07-01,SoilMoi0_10cm_inst,Ampara,16.592
 2026-08-01,SoilMoi0_10cm_inst,Ampara,20.7424
+2026-09-01,SoilMoi0_10cm_inst,Ampara,19.8479
 2000-01-01,SoilMoi0_10cm_inst,Anuradhapura,28.1825
 2000-02-01,SoilMoi0_10cm_inst,Anuradhapura,26.6619
 2000-03-01,SoilMoi0_10cm_inst,Anuradhapura,23.3333
@@ -24639,6 +24715,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Anuradhapura,17.6909
 2026-07-01,SoilMoi0_10cm_inst,Anuradhapura,15.0781
 2026-08-01,SoilMoi0_10cm_inst,Anuradhapura,17.5133
+2026-09-01,SoilMoi0_10cm_inst,Anuradhapura,19.2929
 2000-01-01,SoilMoi0_10cm_inst,Badulla,31.8708
 2000-02-01,SoilMoi0_10cm_inst,Badulla,30.7058
 2000-03-01,SoilMoi0_10cm_inst,Badulla,29.7272
@@ -24959,6 +25036,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Badulla,22.7165
 2026-07-01,SoilMoi0_10cm_inst,Badulla,18.2226
 2026-08-01,SoilMoi0_10cm_inst,Badulla,21.0381
+2026-09-01,SoilMoi0_10cm_inst,Badulla,21.2231
 2000-01-01,SoilMoi0_10cm_inst,Batticaloa,29.6168
 2000-02-01,SoilMoi0_10cm_inst,Batticaloa,27.8776
 2000-03-01,SoilMoi0_10cm_inst,Batticaloa,25.054
@@ -25279,6 +25357,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Batticaloa,18.5018
 2026-07-01,SoilMoi0_10cm_inst,Batticaloa,13.8565
 2026-08-01,SoilMoi0_10cm_inst,Batticaloa,18.0166
+2026-09-01,SoilMoi0_10cm_inst,Batticaloa,16.9398
 2000-01-01,SoilMoi0_10cm_inst,Colombo,28.2781
 2000-02-01,SoilMoi0_10cm_inst,Colombo,27.9889
 2000-03-01,SoilMoi0_10cm_inst,Colombo,28.3933
@@ -25599,6 +25678,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Colombo,28.6728
 2026-07-01,SoilMoi0_10cm_inst,Colombo,25.5013
 2026-08-01,SoilMoi0_10cm_inst,Colombo,27.1968
+2026-09-01,SoilMoi0_10cm_inst,Colombo,28.1245
 2000-01-01,SoilMoi0_10cm_inst,Galle,30.374
 2000-02-01,SoilMoi0_10cm_inst,Galle,29.4273
 2000-03-01,SoilMoi0_10cm_inst,Galle,29.6593
@@ -25919,6 +25999,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Galle,27.7169
 2026-07-01,SoilMoi0_10cm_inst,Galle,25.0325
 2026-08-01,SoilMoi0_10cm_inst,Galle,26.9654
+2026-09-01,SoilMoi0_10cm_inst,Galle,27.7177
 2000-01-01,SoilMoi0_10cm_inst,Gampaha,28.476
 2000-02-01,SoilMoi0_10cm_inst,Gampaha,28.2759
 2000-03-01,SoilMoi0_10cm_inst,Gampaha,27.8256
@@ -26239,6 +26320,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Gampaha,27.4789
 2026-07-01,SoilMoi0_10cm_inst,Gampaha,25.2219
 2026-08-01,SoilMoi0_10cm_inst,Gampaha,26.3088
+2026-09-01,SoilMoi0_10cm_inst,Gampaha,27.6235
 2000-01-01,SoilMoi0_10cm_inst,Hambantota,30.6158
 2000-02-01,SoilMoi0_10cm_inst,Hambantota,29.0956
 2000-03-01,SoilMoi0_10cm_inst,Hambantota,28.9161
@@ -26559,6 +26641,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Hambantota,19.5027
 2026-07-01,SoilMoi0_10cm_inst,Hambantota,16.1883
 2026-08-01,SoilMoi0_10cm_inst,Hambantota,18.6865
+2026-09-01,SoilMoi0_10cm_inst,Hambantota,20.6841
 2000-01-01,SoilMoi0_10cm_inst,Jaffna,
 2000-02-01,SoilMoi0_10cm_inst,Jaffna,
 2000-03-01,SoilMoi0_10cm_inst,Jaffna,
@@ -26879,6 +26962,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Jaffna,
 2026-07-01,SoilMoi0_10cm_inst,Jaffna,
 2026-08-01,SoilMoi0_10cm_inst,Jaffna,
+2026-09-01,SoilMoi0_10cm_inst,Jaffna,
 2000-01-01,SoilMoi0_10cm_inst,Kalutara,30.2073
 2000-02-01,SoilMoi0_10cm_inst,Kalutara,29.5161
 2000-03-01,SoilMoi0_10cm_inst,Kalutara,29.9021
@@ -27199,6 +27283,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Kalutara,28.7698
 2026-07-01,SoilMoi0_10cm_inst,Kalutara,26.3136
 2026-08-01,SoilMoi0_10cm_inst,Kalutara,28.2411
+2026-09-01,SoilMoi0_10cm_inst,Kalutara,28.7874
 2000-01-01,SoilMoi0_10cm_inst,Kandy,32.588
 2000-02-01,SoilMoi0_10cm_inst,Kandy,31.6833
 2000-03-01,SoilMoi0_10cm_inst,Kandy,30.5065
@@ -27519,6 +27604,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Kandy,28.4937
 2026-07-01,SoilMoi0_10cm_inst,Kandy,25.1639
 2026-08-01,SoilMoi0_10cm_inst,Kandy,26.6799
+2026-09-01,SoilMoi0_10cm_inst,Kandy,28.5248
 2000-01-01,SoilMoi0_10cm_inst,Kegalle,31.2413
 2000-02-01,SoilMoi0_10cm_inst,Kegalle,30.6173
 2000-03-01,SoilMoi0_10cm_inst,Kegalle,30.049
@@ -27839,6 +27925,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Kegalle,29.5659
 2026-07-01,SoilMoi0_10cm_inst,Kegalle,27.3451
 2026-08-01,SoilMoi0_10cm_inst,Kegalle,29.1466
+2026-09-01,SoilMoi0_10cm_inst,Kegalle,30.1784
 2000-01-01,SoilMoi0_10cm_inst,Kilinochchi,26.6404
 2000-02-01,SoilMoi0_10cm_inst,Kilinochchi,23.5837
 2000-03-01,SoilMoi0_10cm_inst,Kilinochchi,17.9218
@@ -28159,6 +28246,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Kilinochchi,14.9329
 2026-07-01,SoilMoi0_10cm_inst,Kilinochchi,14.2105
 2026-08-01,SoilMoi0_10cm_inst,Kilinochchi,17.3601
+2026-09-01,SoilMoi0_10cm_inst,Kilinochchi,17.581
 2000-01-01,SoilMoi0_10cm_inst,Kurunegala,28.8421
 2000-02-01,SoilMoi0_10cm_inst,Kurunegala,28.0523
 2000-03-01,SoilMoi0_10cm_inst,Kurunegala,26.1166
@@ -28479,6 +28567,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Kurunegala,25.5375
 2026-07-01,SoilMoi0_10cm_inst,Kurunegala,22.3221
 2026-08-01,SoilMoi0_10cm_inst,Kurunegala,23.9129
+2026-09-01,SoilMoi0_10cm_inst,Kurunegala,26.171
 2000-01-01,SoilMoi0_10cm_inst,Mannar,27.7157
 2000-02-01,SoilMoi0_10cm_inst,Mannar,26.3353
 2000-03-01,SoilMoi0_10cm_inst,Mannar,22.6566
@@ -28799,6 +28888,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Mannar,18.2363
 2026-07-01,SoilMoi0_10cm_inst,Mannar,16.2136
 2026-08-01,SoilMoi0_10cm_inst,Mannar,18.7434
+2026-09-01,SoilMoi0_10cm_inst,Mannar,19.5088
 2000-01-01,SoilMoi0_10cm_inst,Matale,30.0154
 2000-02-01,SoilMoi0_10cm_inst,Matale,28.9176
 2000-03-01,SoilMoi0_10cm_inst,Matale,26.7364
@@ -29119,6 +29209,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Matale,25.0207
 2026-07-01,SoilMoi0_10cm_inst,Matale,21.0422
 2026-08-01,SoilMoi0_10cm_inst,Matale,22.7571
+2026-09-01,SoilMoi0_10cm_inst,Matale,25.2788
 2000-01-01,SoilMoi0_10cm_inst,Matara,30.6243
 2000-02-01,SoilMoi0_10cm_inst,Matara,29.4788
 2000-03-01,SoilMoi0_10cm_inst,Matara,29.4493
@@ -29439,6 +29530,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Matara,26.4328
 2026-07-01,SoilMoi0_10cm_inst,Matara,23.2867
 2026-08-01,SoilMoi0_10cm_inst,Matara,24.9397
+2026-09-01,SoilMoi0_10cm_inst,Matara,25.8045
 2000-01-01,SoilMoi0_10cm_inst,Monaragala,31.3369
 2000-02-01,SoilMoi0_10cm_inst,Monaragala,29.9823
 2000-03-01,SoilMoi0_10cm_inst,Monaragala,29.2838
@@ -29759,6 +29851,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Monaragala,19.6862
 2026-07-01,SoilMoi0_10cm_inst,Monaragala,16.0961
 2026-08-01,SoilMoi0_10cm_inst,Monaragala,18.9597
+2026-09-01,SoilMoi0_10cm_inst,Monaragala,19.9958
 2000-01-01,SoilMoi0_10cm_inst,Mullaitivu,27.597
 2000-02-01,SoilMoi0_10cm_inst,Mullaitivu,25.2523
 2000-03-01,SoilMoi0_10cm_inst,Mullaitivu,20.4679
@@ -30079,6 +30172,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Mullaitivu,15.7632
 2026-07-01,SoilMoi0_10cm_inst,Mullaitivu,14.9632
 2026-08-01,SoilMoi0_10cm_inst,Mullaitivu,17.9384
+2026-09-01,SoilMoi0_10cm_inst,Mullaitivu,17.8425
 2000-01-01,SoilMoi0_10cm_inst,Nuwara Eliya,30.965
 2000-02-01,SoilMoi0_10cm_inst,Nuwara Eliya,30.0584
 2000-03-01,SoilMoi0_10cm_inst,Nuwara Eliya,29.5381
@@ -30399,6 +30493,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Nuwara Eliya,26.9923
 2026-07-01,SoilMoi0_10cm_inst,Nuwara Eliya,23.8367
 2026-08-01,SoilMoi0_10cm_inst,Nuwara Eliya,25.6611
+2026-09-01,SoilMoi0_10cm_inst,Nuwara Eliya,26.9783
 2000-01-01,SoilMoi0_10cm_inst,Polonnaruwa,30.2936
 2000-02-01,SoilMoi0_10cm_inst,Polonnaruwa,28.8113
 2000-03-01,SoilMoi0_10cm_inst,Polonnaruwa,25.7703
@@ -30719,6 +30814,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Polonnaruwa,19.1619
 2026-07-01,SoilMoi0_10cm_inst,Polonnaruwa,15.7028
 2026-08-01,SoilMoi0_10cm_inst,Polonnaruwa,18.5499
+2026-09-01,SoilMoi0_10cm_inst,Polonnaruwa,19.375
 2000-01-01,SoilMoi0_10cm_inst,Puttalam,26.7362
 2000-02-01,SoilMoi0_10cm_inst,Puttalam,25.838
 2000-03-01,SoilMoi0_10cm_inst,Puttalam,23.4245
@@ -31039,6 +31135,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Puttalam,21.8956
 2026-07-01,SoilMoi0_10cm_inst,Puttalam,18.6202
 2026-08-01,SoilMoi0_10cm_inst,Puttalam,19.679
+2026-09-01,SoilMoi0_10cm_inst,Puttalam,22.0448
 2000-01-01,SoilMoi0_10cm_inst,Ratnapura,30.4854
 2000-02-01,SoilMoi0_10cm_inst,Ratnapura,29.6484
 2000-03-01,SoilMoi0_10cm_inst,Ratnapura,29.7525
@@ -31359,6 +31456,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Ratnapura,26.565
 2026-07-01,SoilMoi0_10cm_inst,Ratnapura,23.2411
 2026-08-01,SoilMoi0_10cm_inst,Ratnapura,25.2343
+2026-09-01,SoilMoi0_10cm_inst,Ratnapura,26.0992
 2000-01-01,SoilMoi0_10cm_inst,Trincomalee,31.1264
 2000-02-01,SoilMoi0_10cm_inst,Trincomalee,29.2944
 2000-03-01,SoilMoi0_10cm_inst,Trincomalee,25.3142
@@ -31679,6 +31777,7 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Trincomalee,17.2299
 2026-07-01,SoilMoi0_10cm_inst,Trincomalee,16.575
 2026-08-01,SoilMoi0_10cm_inst,Trincomalee,18.2911
+2026-09-01,SoilMoi0_10cm_inst,Trincomalee,18.9505
 2000-01-01,SoilMoi0_10cm_inst,Vavuniya,28.0628
 2000-02-01,SoilMoi0_10cm_inst,Vavuniya,26.4195
 2000-03-01,SoilMoi0_10cm_inst,Vavuniya,22.5345
@@ -31999,3 +32098,4 @@ time,var,district,value
 2026-06-01,SoilMoi0_10cm_inst,Vavuniya,17.5644
 2026-07-01,SoilMoi0_10cm_inst,Vavuniya,15.6926
 2026-08-01,SoilMoi0_10cm_inst,Vavuniya,18.4366
+2026-09-01,SoilMoi0_10cm_inst,Vavuniya,19.1135
