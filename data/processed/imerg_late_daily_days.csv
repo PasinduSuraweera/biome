@@ -571,6 +571,7 @@ time,var,district,value
 2026-12-22,rain_mm,Ampara,0.7701
 2026-12-23,rain_mm,Ampara,9.1871
 2026-12-24,rain_mm,Ampara,22.3381
+2026-12-25,rain_mm,Ampara,22.7872
 2025-06-01,rain_mm,Anuradhapura,0.035
 2025-06-02,rain_mm,Anuradhapura,0.2986
 2025-06-03,rain_mm,Anuradhapura,0.6021
@@ -1143,6 +1144,7 @@ time,var,district,value
 2026-12-22,rain_mm,Anuradhapura,0.0097
 2026-12-23,rain_mm,Anuradhapura,0.0
 2026-12-24,rain_mm,Anuradhapura,0.3293
+2026-12-25,rain_mm,Anuradhapura,0.241
 2025-06-01,rain_mm,Badulla,0.0892
 2025-06-02,rain_mm,Badulla,0.0381
 2025-06-03,rain_mm,Badulla,0.1442
@@ -1715,6 +1717,7 @@ time,var,district,value
 2026-12-22,rain_mm,Badulla,0.3348
 2026-12-23,rain_mm,Badulla,1.1228
 2026-12-24,rain_mm,Badulla,24.3064
+2026-12-25,rain_mm,Badulla,27.6096
 2025-06-01,rain_mm,Batticaloa,2.0843
 2025-06-02,rain_mm,Batticaloa,0.0127
 2025-06-03,rain_mm,Batticaloa,0.1269
@@ -2287,6 +2290,7 @@ time,var,district,value
 2026-12-22,rain_mm,Batticaloa,0.4937
 2026-12-23,rain_mm,Batticaloa,2.5169
 2026-12-24,rain_mm,Batticaloa,12.6164
+2026-12-25,rain_mm,Batticaloa,11.1192
 2025-06-01,rain_mm,Colombo,0.037
 2025-06-02,rain_mm,Colombo,0.0086
 2025-06-03,rain_mm,Colombo,0.7044
@@ -2859,6 +2863,7 @@ time,var,district,value
 2026-12-22,rain_mm,Colombo,0.0
 2026-12-23,rain_mm,Colombo,0.0173
 2026-12-24,rain_mm,Colombo,0.0218
+2026-12-25,rain_mm,Colombo,2.9793
 2025-06-01,rain_mm,Galle,5.0366
 2025-06-02,rain_mm,Galle,0.0141
 2025-06-03,rain_mm,Galle,0.3375
@@ -3431,6 +3436,7 @@ time,var,district,value
 2026-12-22,rain_mm,Galle,2.022
 2026-12-23,rain_mm,Galle,4.4062
 2026-12-24,rain_mm,Galle,10.9231
+2026-12-25,rain_mm,Galle,18.4542
 2025-06-01,rain_mm,Gampaha,0.0537
 2025-06-02,rain_mm,Gampaha,0.0
 2025-06-03,rain_mm,Gampaha,0.0207
@@ -4003,6 +4009,7 @@ time,var,district,value
 2026-12-22,rain_mm,Gampaha,0.0
 2026-12-23,rain_mm,Gampaha,0.0
 2026-12-24,rain_mm,Gampaha,0.5044
+2026-12-25,rain_mm,Gampaha,3.1309
 2025-06-01,rain_mm,Hambantota,0.3466
 2025-06-02,rain_mm,Hambantota,0.0141
 2025-06-03,rain_mm,Hambantota,0.0001
@@ -4575,6 +4582,7 @@ time,var,district,value
 2026-12-22,rain_mm,Hambantota,0.2443
 2026-12-23,rain_mm,Hambantota,5.5717
 2026-12-24,rain_mm,Hambantota,5.1967
+2026-12-25,rain_mm,Hambantota,11.1848
 2025-06-01,rain_mm,Jaffna,0.5885
 2025-06-02,rain_mm,Jaffna,1.6082
 2025-06-03,rain_mm,Jaffna,0.8327
@@ -5147,6 +5155,7 @@ time,var,district,value
 2026-12-22,rain_mm,Jaffna,0.0111
 2026-12-23,rain_mm,Jaffna,0.0
 2026-12-24,rain_mm,Jaffna,0.0
+2026-12-25,rain_mm,Jaffna,0.0004
 2025-06-01,rain_mm,Kalutara,0.3087
 2025-06-02,rain_mm,Kalutara,0.032
 2025-06-03,rain_mm,Kalutara,0.2981
@@ -5719,6 +5728,7 @@ time,var,district,value
 2026-12-22,rain_mm,Kalutara,3.9194
 2026-12-23,rain_mm,Kalutara,6.5738
 2026-12-24,rain_mm,Kalutara,1.3791
+2026-12-25,rain_mm,Kalutara,10.9744
 2025-06-01,rain_mm,Kandy,0.0195
 2025-06-02,rain_mm,Kandy,0.0
 2025-06-03,rain_mm,Kandy,0.0058
@@ -6291,6 +6301,7 @@ time,var,district,value
 2026-12-22,rain_mm,Kandy,0.4733
 2026-12-23,rain_mm,Kandy,0.0506
 2026-12-24,rain_mm,Kandy,23.5039
+2026-12-25,rain_mm,Kandy,23.0386
 2025-06-01,rain_mm,Kegalle,0.0982
 2025-06-02,rain_mm,Kegalle,0.0
 2025-06-03,rain_mm,Kegalle,0.2296
@@ -6863,6 +6874,7 @@ time,var,district,value
 2026-12-22,rain_mm,Kegalle,0.0016
 2026-12-23,rain_mm,Kegalle,0.205
 2026-12-24,rain_mm,Kegalle,3.4228
+2026-12-25,rain_mm,Kegalle,12.529
 2025-06-01,rain_mm,Kilinochchi,0.0017
 2025-06-02,rain_mm,Kilinochchi,17.8149
 2025-06-03,rain_mm,Kilinochchi,0.0059
@@ -7435,6 +7447,7 @@ time,var,district,value
 2026-12-22,rain_mm,Kilinochchi,0.0072
 2026-12-23,rain_mm,Kilinochchi,0.0
 2026-12-24,rain_mm,Kilinochchi,0.0
+2026-12-25,rain_mm,Kilinochchi,0.0
 2025-06-01,rain_mm,Kurunegala,0.2459
 2025-06-02,rain_mm,Kurunegala,0.0
 2025-06-03,rain_mm,Kurunegala,0.2796
@@ -8007,6 +8020,7 @@ time,var,district,value
 2026-12-22,rain_mm,Kurunegala,0.0
 2026-12-23,rain_mm,Kurunegala,0.0001
 2026-12-24,rain_mm,Kurunegala,6.1961
+2026-12-25,rain_mm,Kurunegala,2.8618
 2025-06-01,rain_mm,Mannar,0.3812
 2025-06-02,rain_mm,Mannar,9.981
 2025-06-03,rain_mm,Mannar,0.1088
@@ -8579,6 +8593,7 @@ time,var,district,value
 2026-12-22,rain_mm,Mannar,0.0
 2026-12-23,rain_mm,Mannar,0.0
 2026-12-24,rain_mm,Mannar,0.0
+2026-12-25,rain_mm,Mannar,0.0
 2025-06-01,rain_mm,Matale,0.1846
 2025-06-02,rain_mm,Matale,0.0
 2025-06-03,rain_mm,Matale,0.0036
@@ -9151,6 +9166,7 @@ time,var,district,value
 2026-12-22,rain_mm,Matale,0.0075
 2026-12-23,rain_mm,Matale,0.0031
 2026-12-24,rain_mm,Matale,11.6135
+2026-12-25,rain_mm,Matale,14.6648
 2025-06-01,rain_mm,Matara,3.5285
 2025-06-02,rain_mm,Matara,0.1191
 2025-06-03,rain_mm,Matara,0.0
@@ -9723,6 +9739,7 @@ time,var,district,value
 2026-12-22,rain_mm,Matara,1.1472
 2026-12-23,rain_mm,Matara,3.9111
 2026-12-24,rain_mm,Matara,6.3149
+2026-12-25,rain_mm,Matara,8.8604
 2025-06-01,rain_mm,Monaragala,0.0627
 2025-06-02,rain_mm,Monaragala,0.0
 2025-06-03,rain_mm,Monaragala,0.2099
@@ -10295,6 +10312,7 @@ time,var,district,value
 2026-12-22,rain_mm,Monaragala,0.1928
 2026-12-23,rain_mm,Monaragala,2.862
 2026-12-24,rain_mm,Monaragala,19.3753
+2026-12-25,rain_mm,Monaragala,21.1726
 2025-06-01,rain_mm,Mullaitivu,0.9434
 2025-06-02,rain_mm,Mullaitivu,13.5045
 2025-06-03,rain_mm,Mullaitivu,0.1371
@@ -10867,6 +10885,7 @@ time,var,district,value
 2026-12-22,rain_mm,Mullaitivu,0.0
 2026-12-23,rain_mm,Mullaitivu,0.0
 2026-12-24,rain_mm,Mullaitivu,0.0
+2026-12-25,rain_mm,Mullaitivu,0.0
 2025-06-01,rain_mm,Nuwara Eliya,0.269
 2025-06-02,rain_mm,Nuwara Eliya,0.2761
 2025-06-03,rain_mm,Nuwara Eliya,0.2146
@@ -11439,6 +11458,7 @@ time,var,district,value
 2026-12-22,rain_mm,Nuwara Eliya,0.8718
 2026-12-23,rain_mm,Nuwara Eliya,1.397
 2026-12-24,rain_mm,Nuwara Eliya,26.8024
+2026-12-25,rain_mm,Nuwara Eliya,24.0311
 2025-06-01,rain_mm,Polonnaruwa,0.4317
 2025-06-02,rain_mm,Polonnaruwa,0.0
 2025-06-03,rain_mm,Polonnaruwa,0.1618
@@ -12011,6 +12031,7 @@ time,var,district,value
 2026-12-22,rain_mm,Polonnaruwa,0.0371
 2026-12-23,rain_mm,Polonnaruwa,0.0001
 2026-12-24,rain_mm,Polonnaruwa,5.9543
+2026-12-25,rain_mm,Polonnaruwa,2.8943
 2025-06-01,rain_mm,Puttalam,0.0891
 2025-06-02,rain_mm,Puttalam,0.0802
 2025-06-03,rain_mm,Puttalam,1.2704
@@ -12583,6 +12604,7 @@ time,var,district,value
 2026-12-22,rain_mm,Puttalam,0.0
 2026-12-23,rain_mm,Puttalam,0.0
 2026-12-24,rain_mm,Puttalam,1.3128
+2026-12-25,rain_mm,Puttalam,0.2011
 2025-06-01,rain_mm,Ratnapura,0.049
 2025-06-02,rain_mm,Ratnapura,0.0086
 2025-06-03,rain_mm,Ratnapura,0.3111
@@ -13155,6 +13177,7 @@ time,var,district,value
 2026-12-22,rain_mm,Ratnapura,1.6753
 2026-12-23,rain_mm,Ratnapura,6.6967
 2026-12-24,rain_mm,Ratnapura,3.041
+2026-12-25,rain_mm,Ratnapura,19.3102
 2025-06-01,rain_mm,Trincomalee,0.0157
 2025-06-02,rain_mm,Trincomalee,0.1537
 2025-06-03,rain_mm,Trincomalee,0.3979
@@ -13727,6 +13750,7 @@ time,var,district,value
 2026-12-22,rain_mm,Trincomalee,0.2978
 2026-12-23,rain_mm,Trincomalee,0.0
 2026-12-24,rain_mm,Trincomalee,0.0057
+2026-12-25,rain_mm,Trincomalee,0.0006
 2025-06-01,rain_mm,Vavuniya,0.5912
 2025-06-02,rain_mm,Vavuniya,2.1973
 2025-06-03,rain_mm,Vavuniya,0.0415
@@ -14299,3 +14323,4 @@ time,var,district,value
 2026-12-22,rain_mm,Vavuniya,0.0
 2026-12-23,rain_mm,Vavuniya,0.0
 2026-12-24,rain_mm,Vavuniya,0.0
+2026-12-25,rain_mm,Vavuniya,0.0
