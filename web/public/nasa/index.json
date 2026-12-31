@@ -2,38 +2,38 @@
  "source": "NASA GIBS / Worldview",
  "images": [
   {
-   "id": "ditwah-rain-2025-11-26",
-   "group": "ditwah_rain",
+   "id": "ditwah-2025-11-26",
+   "group": "ditwah",
    "date": "2025-11-26",
-   "file": "nasa/ditwah-rain-2025-11-26.jpg",
+   "file": "nasa/ditwah-2025-11-26.jpg",
    "w": 1200,
    "h": 960,
-   "layer": "IMERG_Precipitation_Rate",
-   "title": "IMERG_Precipitation_Rate",
+   "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+   "title": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
    "bbox": [
     72.0,
     0.0,
     92.0,
     16.0
    ],
-   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2025-11-26"
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_SNPP_CorrectedReflectance_TrueColor&t=2025-11-26"
   },
   {
-   "id": "ditwah-rain-2025-11-27",
-   "group": "ditwah_rain",
+   "id": "ditwah-2025-11-27",
+   "group": "ditwah",
    "date": "2025-11-27",
-   "file": "nasa/ditwah-rain-2025-11-27.jpg",
+   "file": "nasa/ditwah-2025-11-27.jpg",
    "w": 1200,
    "h": 960,
-   "layer": "IMERG_Precipitation_Rate",
-   "title": "IMERG_Precipitation_Rate",
+   "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+   "title": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
    "bbox": [
     72.0,
     0.0,
     92.0,
     16.0
    ],
-   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2025-11-27"
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_SNPP_CorrectedReflectance_TrueColor&t=2025-11-27"
   },
   {
    "id": "ditwah-2025-11-28",
@@ -70,6 +70,23 @@
    "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2025-11-28"
   },
   {
+   "id": "ditwah-2025-11-29",
+   "group": "ditwah",
+   "date": "2025-11-29",
+   "file": "nasa/ditwah-2025-11-29.jpg",
+   "w": 1200,
+   "h": 960,
+   "layer": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+   "title": "VIIRS_SNPP_CorrectedReflectance_TrueColor",
+   "bbox": [
+    72.0,
+    0.0,
+    92.0,
+    16.0
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_SNPP_CorrectedReflectance_TrueColor&t=2025-11-29"
+  },
+  {
    "id": "ditwah-rain-2025-11-29",
    "group": "ditwah_rain",
    "date": "2025-11-29",
@@ -87,9 +104,60 @@
    "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2025-11-29"
   },
   {
+   "id": "now-1",
+   "group": "now",
+   "date": "2026-12-30",
+   "file": "nasa/now-1.jpg",
+   "w": 1200,
+   "h": 960,
+   "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+   "title": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+   "bbox": [
+    72.0,
+    0.0,
+    92.0,
+    16.0
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_NOAA20_CorrectedReflectance_TrueColor&t=2026-12-30"
+  },
+  {
+   "id": "now-rain-1",
+   "group": "now_rain",
+   "date": "2026-12-30",
+   "file": "nasa/now-rain-1.jpg",
+   "w": 1200,
+   "h": 960,
+   "layer": "IMERG_Precipitation_Rate",
+   "title": "IMERG_Precipitation_Rate",
+   "bbox": [
+    72.0,
+    0.0,
+    92.0,
+    16.0
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2026-12-30"
+  },
+  {
+   "id": "now-2",
+   "group": "now",
+   "date": "2026-12-29",
+   "file": "nasa/now-2.jpg",
+   "w": 1200,
+   "h": 960,
+   "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+   "title": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+   "bbox": [
+    72.0,
+    0.0,
+    92.0,
+    16.0
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_NOAA20_CorrectedReflectance_TrueColor&t=2026-12-29"
+  },
+  {
    "id": "now-rain-2",
    "group": "now_rain",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "file": "nasa/now-rain-2.jpg",
    "w": 1200,
    "h": 960,
@@ -101,12 +169,12 @@
     92.0,
     16.0
    ],
-   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2026-12-28"
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2026-12-29"
   },
   {
    "id": "now-3",
    "group": "now",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "file": "nasa/now-3.jpg",
    "w": 1200,
    "h": 960,
@@ -118,12 +186,12 @@
     92.0,
     16.0
    ],
-   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_NOAA20_CorrectedReflectance_TrueColor&t=2026-12-27"
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,VIIRS_NOAA20_CorrectedReflectance_TrueColor&t=2026-12-28"
   },
   {
    "id": "now-rain-3",
    "group": "now_rain",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "file": "nasa/now-rain-3.jpg",
    "w": 1200,
    "h": 960,
@@ -135,7 +203,7 @@
     92.0,
     16.0
    ],
-   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2026-12-27"
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=72.0,0.0,92.0,16.0&l=Coastlines_15m,IMERG_Precipitation_Rate,BlueMarble_ShadedRelief_Bathymetry&t=2026-12-28"
   },
   {
    "id": "flood-2025-12-01",
@@ -155,6 +223,23 @@
    "worldview": "https://worldview.earthdata.nasa.gov/?v=80.6,7.0,82.0,8.9&l=Coastlines_15m,VIIRS_Combined_Flood_3-Day,BlueMarble_ShadedRelief_Bathymetry&t=2025-12-01"
   },
   {
+   "id": "flood-2025-12-03",
+   "group": "flood",
+   "date": "2025-12-03",
+   "file": "nasa/flood-2025-12-03.jpg",
+   "w": 900,
+   "h": 1221,
+   "layer": "VIIRS_Combined_Flood_3-Day",
+   "title": "VIIRS_Combined_Flood_3-Day",
+   "bbox": [
+    80.6,
+    7.0,
+    82.0,
+    8.9
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=80.6,7.0,82.0,8.9&l=Coastlines_15m,VIIRS_Combined_Flood_3-Day,BlueMarble_ShadedRelief_Bathymetry&t=2025-12-03"
+  },
+  {
    "id": "ndvi-2025-09-01",
    "group": "ndvi",
    "date": "2025-09-01",
@@ -170,6 +255,57 @@
     10.3
    ],
    "worldview": "https://worldview.earthdata.nasa.gov/?v=78.9,5.4,82.6,10.3&l=Coastlines_15m,MODIS_Terra_L3_NDVI_Monthly&t=2025-09-01"
+  },
+  {
+   "id": "ndvi-2026-09-01",
+   "group": "ndvi",
+   "date": "2026-09-01",
+   "file": "nasa/ndvi-2026-09-01.jpg",
+   "w": 900,
+   "h": 1192,
+   "layer": "MODIS_Terra_L3_NDVI_Monthly",
+   "title": "MODIS_Terra_L3_NDVI_Monthly",
+   "bbox": [
+    78.9,
+    5.4,
+    82.6,
+    10.3
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=78.9,5.4,82.6,10.3&l=Coastlines_15m,MODIS_Terra_L3_NDVI_Monthly&t=2026-09-01"
+  },
+  {
+   "id": "soil-2025-12-01",
+   "group": "soil",
+   "date": "2025-12-01",
+   "file": "nasa/soil-2025-12-01.jpg",
+   "w": 900,
+   "h": 1192,
+   "layer": "GLDAS_Underground_Soil_Moisture_Monthly",
+   "title": "GLDAS_Underground_Soil_Moisture_Monthly",
+   "bbox": [
+    78.9,
+    5.4,
+    82.6,
+    10.3
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=78.9,5.4,82.6,10.3&l=Coastlines_15m,GLDAS_Underground_Soil_Moisture_Monthly&t=2025-12-01"
+  },
+  {
+   "id": "soil-2026-03-01",
+   "group": "soil",
+   "date": "2026-03-01",
+   "file": "nasa/soil-2026-03-01.jpg",
+   "w": 900,
+   "h": 1192,
+   "layer": "GLDAS_Underground_Soil_Moisture_Monthly",
+   "title": "GLDAS_Underground_Soil_Moisture_Monthly",
+   "bbox": [
+    78.9,
+    5.4,
+    82.6,
+    10.3
+   ],
+   "worldview": "https://worldview.earthdata.nasa.gov/?v=78.9,5.4,82.6,10.3&l=Coastlines_15m,GLDAS_Underground_Soil_Moisture_Monthly&t=2026-03-01"
   },
   {
    "id": "soil-2026-06-01",
